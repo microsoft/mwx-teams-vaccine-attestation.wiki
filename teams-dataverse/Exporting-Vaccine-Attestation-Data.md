@@ -32,7 +32,7 @@ Here is a summary of the steps involved for deployment.
 6.	Click on continue from license screen
 7.	On configure screen select user or groups for deployment
 
-![Excel PowerApps Add-in](/assets/PowerAppsAddin.png)
+![Excel PowerApps Add-in](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/PowerAppsAddin.png)
 
 
  
