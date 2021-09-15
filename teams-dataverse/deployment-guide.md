@@ -30,7 +30,7 @@ Follow the instructions to Add members to the team. Now you’re ready to create
 
 ![Publish App Teams](../assets/PublishAppTeams.png)
 
-![Save to Channel](../assets/SaveToChannel.png)
+![Save to Channel](../assets/SavetoChannel.png)
 
 4. In the Teams tab, find the New Team and find the New Team Attestation App.
 5. Download the solution from the Vaccine Attestation repo here: [Microsoft Teams Vaccine Attestation]() 
