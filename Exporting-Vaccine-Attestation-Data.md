@@ -12,7 +12,7 @@
 
 6. If prompted select sign-in on Excel PowerApps add-in with same credentials used in PowerApps. 
 
-If Office Store addi-in downloading has been disabled in your organization you may get the following message:
+If Office Store add-in downloading has been disabled in your organization you may get the following message:
 
 _Office 365 has been configured to prevent individual acquisition and execution of Office Store Add-ins_
 
