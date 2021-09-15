@@ -5,7 +5,7 @@
 1. Create a Team – Create a Team in Microsoft Teams: 
 2. On the bottom, left side of the Teams application, select Join or create a team. 
 
-![Create Team](../assets/CreateTeam.png)
+![Create Team](/../assets/CreateTeam.png)
 
 Follow the steps to create a basic team from scratch.  
 
