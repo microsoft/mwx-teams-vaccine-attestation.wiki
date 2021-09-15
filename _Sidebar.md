@@ -1,6 +1,6 @@
 * Overview
   * Teams Dataverse Solution
-    * [Overview])()./teams-dataverse/overview.md)
-    * [User Guide](./teams-dataverse/user-guide.md)
-    * [Deployment Guide](./teams-dataverse/deployment-guide.md)
+    * [Overview])(./teams-dataverse/overview)
+    * [User Guide](./teams-dataverse/user-guide)
+    * [Deployment Guide](./teams-dataverse/deployment-guide)
 
