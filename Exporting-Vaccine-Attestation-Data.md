@@ -32,7 +32,7 @@ Here is a summary of the steps involved for deployment.
 6.	Click on continue from license screen
 7.	On configure screen select user or groups for deployment
 
-![PowerApps Add-in](assets/powerappsaddin.png)
+![Excel PowerApps Add-in](assets/PowerAppsAddin.png)
 
 
  
