@@ -10,7 +10,7 @@
 Follow the steps to create a basic team from scratch.  
 
 3. Determine if the team should be Private and only available to those invited, or Public and available to anyone inside the organization.  
-4. Click the Create button
+4. Click the Create button.
 
 ![New Team](../assets/NewTeam.png)
 
