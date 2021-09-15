@@ -8,7 +8,7 @@
 4. Select Tables from the left rail 
 5. Click on elipse next to the Attestation table
 
-![Export](../assets/exporttable.png)
+![Export]({{site.url}}../assets/exporttable.png)
 
 6. If prompted select sign-in on Excel PowerApps add-in with same credentials used in PowerApps. 
 
