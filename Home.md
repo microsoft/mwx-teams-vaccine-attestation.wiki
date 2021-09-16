@@ -1,9 +1,9 @@
 
 
 ## Overview
-Recently, [President Biden’s announced his COVID vaccination attestation mandate](https://www.cbsnews.com/live-updates/biden-covid-19-vaccine-mandate-live-stream-today-2021-09-09/) for employers and it impacts both the public and private sectors. The PowerApps solution provided here aims to allow organizations to support the mandate.
+Recently, [the President announced the COVID vaccination attestation mandate](https://www.whitehouse.gov/briefing-room/speeches-remarks/2021/09/09/remarks-by-president-biden-on-fighting-the-covid-19-pandemic-3/) for employers and the impact to the public sector and the private sector. This solution provides organizations with a PowerApp to deploy in response to the mandate.
 
-![Screenshot of home screen](./assets/home-screen-clean.png)
+![Screenshot of home screen](../../wiki/assets/home-screen-clean.png)
 
 ## Attestation Solutions
 There are a few variations of the solution and different factors within your organization will drive what version to use.  These include, but not limited to:
@@ -20,8 +20,8 @@ Organizations can upgrade the Microsoft Dataverse for Teams solution to the full
 ## Microsoft 365 Compatibility
 Solution|Commercial|GCC|GCC High|GCC DoD
 -|-|-|-|-
-Microsoft Teams Dataverse|![Supported](./assets/supported.png)|![Supported](./assets/supported.png)|![Not Supported](./assets/not-supported.png)|![Not Supported](./assets/not-supported.png)
-Microsoft Dataverse|![Supported](./assets/supported.png)|![Supported](./assets/supported.png)|![Not Supported](./assets/supported.png)|![Not Supported](./assets/supported.png)
+Microsoft Teams Dataverse|![Supported](../../wiki/assets/supported.png)|![Supported](../../wiki/assets/supported.png)|![Not Supported](../../wiki/assets/not-supported.png)|![Not Supported](../../wiki/assets/not-supported.png)
+Microsoft Dataverse|![Supported](../../wiki/assets/supported.png)|![Supported](../../wiki/assets/supported.png)|![Not Supported](../../wiki/assets/supported.png)|![Not Supported](../../wiki/assets/supported.png)
 
 ## Solution Functionality
 Users are able to: 
