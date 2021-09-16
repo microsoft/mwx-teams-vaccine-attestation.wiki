@@ -2,7 +2,7 @@
 * [Deployment Guide](./deployment-guide)
 * How To
   * [Submit an Attestation for Yourself](./how-to-submit-attestation-for-yourself) 
-  * [Submit an Attestation OnBehalf of a Person](./how-to-submit-attestation-onbehalf-of-another-user) 
+  * [Submit an Attestation OnBehalf of a Person](./how-to-submit-attestation-onbehalf-of-another-person) 
   * [View a Previous Submissions](./how-to-view-a-previous-submission)
   * [Export Vaccine Attestations](./how-to-explort-Vaccine-Attestation-Data)
 * Screens
