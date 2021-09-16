@@ -20,8 +20,8 @@ Organizations can upgrade the Microsoft Dataverse for Teams solution to the full
 ## Microsoft 365 Compatibility
 Solution|Commercial|GCC|GCC High|GCC DoD
 -|-|-|-|-
-Microsoft Teams Dataverse|![Supported](../../wiki/assets/supported.png)|![Supported](../../wiki/assets/supported.png)|![Not Supported](../../wiki/assets/not-supported.png)|![Not Supported](../../wiki/assets/not-supported.png)
-Microsoft Dataverse|![Supported](../../wiki/assets/supported.png)|![Supported](../../wiki/assets/supported.png)|![Not Supported](../../wiki/assets/supported.png)|![Not Supported](../../wiki/assets/supported.png)
+Microsoft Teams Dataverse|![Supported](./assets/supported.png)|![Supported](./assets/supported.png)|![Not Supported](./assets/not-supported.png)|![Not Supported](./assets/not-supported.png)
+Microsoft Dataverse|![Supported](./assets/supported.png)|![Supported](./assets/supported.png)|![Not Supported](./assets/supported.png)|![Not Supported](./assets/supported.png)
 
 ## Solution Functionality
 Users are able to: 
