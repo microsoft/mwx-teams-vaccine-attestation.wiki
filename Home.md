@@ -1,7 +1,7 @@
 
 
 ## Overview
-Recently, [President Biden’s announced his COVID vaccination attestation mandate](https://www.cbsnews.com/live-updates/biden-covid-19-vaccine-mandate-live-stream-today-2021-09-09/) for employers and it impacts both the public and private sectors.
+Recently, [President Biden’s announced his COVID vaccination attestation mandate](https://www.cbsnews.com/live-updates/biden-covid-19-vaccine-mandate-live-stream-today-2021-09-09/) for employers and it impacts both the public and private sectors. The PowerApps solution provided here aims to allow organizations to support the mandate.
 
 ![Screenshot of home screen](./assets/home-screen-clean.png)
 
