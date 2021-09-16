@@ -1,10 +1,10 @@
-* [Overview](https://github.com/microsoft/mwx-teams-vaccine-attestation/wiki/Home)  
-* [User Guide](./teams-dataverse/user-guide)
-  * [Submit an Attestation for Yourself](https://github.com/microsoft/mwx-teams-vaccine-attestation/wiki/submit-attestation) 
-  * [Submit an Attestation OnBehalf of a Person](https://github.com/microsoft/mwx-teams-vaccine-attestation/wiki/submit-attestation-onbehalf) 
-  *  [View Your Attestation Submissions](https://github.com/microsoft/mwx-teams-vaccine-attestation/wiki/teams-dataverse/view-submissions)
-  * [Exporting Vaccine Attestations](https://github.com/microsoft/mwx-teams-vaccine-attestation/wiki/Exporting-Vaccine-Attestation-Data)
-* [Deployment Guide](https://github.com/microsoft/mwx-teams-vaccine-attestation/wiki/teams-dataverse/deployment-guide)
+* [Overview](./Home)  
+* [User Guide](./user-guide)
+  * [Submit an Attestation for Yourself](./submit-attestation-for-yourself) 
+  * [Submit an Attestation OnBehalf of a Person](./submit-attestation-onbehalf-of-another-user) 
+  *  [View Your Attestation Submissions](./view-submissions)
+  * [Exporting Vaccine Attestations](./Exporting-Vaccine-Attestation-Data)
+* [Deployment Guide](./deployment-guide)
 * [Screen References](./screen-reference)
   
 
