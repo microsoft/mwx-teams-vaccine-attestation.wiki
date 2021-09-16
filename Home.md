@@ -33,4 +33,4 @@ Admins are able to:
 
 
 ## Getting Help
-If you find you're having difficulty installing the solution, have found what you believe is a bug, or just have general questions please submit an issue in the repository. We try to monitor and respond to issues as fast as you can.
+If you you have difficulty installing the solution, have found a bug, or have general questions please submit an issue in the repository. We monitor all reported issues and attempt to respond in a timely manner.
