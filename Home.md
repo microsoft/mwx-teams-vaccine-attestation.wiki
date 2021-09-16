@@ -3,7 +3,7 @@
 ## Overview
 Recently, [the President announced the COVID vaccination attestation mandate](https://www.whitehouse.gov/briefing-room/speeches-remarks/2021/09/09/remarks-by-president-biden-on-fighting-the-covid-19-pandemic-3/) for employers and the impact to the public sector and the private sector. This solution provides organizations with a PowerApp to deploy in response to the mandate.
 
-![Screenshot of home screen](../../wiki/assets/home-screen-clean.png)
+![Screenshot of home screen](./assets/home-screen-clean.png)
 
 ## Attestation Solutions
 There are a few variations of the solution and different factors within your organization will drive what version to use.  These include, but not limited to:
