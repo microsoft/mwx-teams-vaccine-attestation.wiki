@@ -5,7 +5,7 @@
   *  [View Your Attestation Submissions](https://github.com/microsoft/mwx-teams-vaccine-attestation/wiki/teams-dataverse/view-submissions)
   * [Exporting Vaccine Attestations](https://github.com/microsoft/mwx-teams-vaccine-attestation/wiki/Exporting-Vaccine-Attestation-Data)
 * [Deployment Guide](https://github.com/microsoft/mwx-teams-vaccine-attestation/wiki/teams-dataverse/deployment-guide)
-* [Screen References](/screen-reference)
+* [Screen References](./screen-reference)
   
 
 
