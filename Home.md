@@ -6,16 +6,16 @@ Recently, [the President announced the COVID vaccination attestation mandate](ht
 ![Screenshot of home screen](./assets/home-screen-clean.png)
 
 ## Attestation Solutions
-There are a few variations of the solution and different factors within your organization will drive what version to use.  These include, but not limited to:
+This solution is available in different flavors. Each flavor is determined by, but not limited to:
 *  Organization Size
 *  Microsoft 365 Version
 *  Power Platform Licensing
 
 ### Microsoft Dataverse for Teams
-The **[Microsoft Dataverse for Teams](https://docs.microsoft.com/en-us/power-platform/admin/about-teams-environment)** solution is for organizations that have Microsoft 365 licensing.  Organizations can deploy it as is, or customize it to meet their requirements. Dataverse for Teams has a 2GB limit for environment (data) per team.  If you need more than 2GB of data, deploy to multiple teams or archive/remove previous attestations based on your organizations retention policy.
+The **[Microsoft Dataverse for Teams](https://docs.microsoft.com/en-us/power-platform/admin/about-teams-environment)** solution is for organizations that have Microsoft 365 licensing.  Organizations can deploy it "as-is" or, customize it to meet their requirements. Dataverse for Teams has a 2GB limit for an environment (data) per team.  If your requirements exceed 2GB of data either 1) deploy the solution to multiple teams or 2) archive/remove previous attestations based on your organizations retention policy.
 
 ### Microsoft Dataverse ###
-Organizations can upgrade the Microsoft Dataverse for Teams solution to the full **[Microsoft Dataverse](https://docs.microsoft.com/en-us/powerapps/maker/data-platform/data-platform-intro)**, if your organization has Power Platform user or app licensing.  The benefits of the Microsoft Dataverse includes environment (data) size limit of 4TB.
+If the organization has Power Platform user or app licensing, the organization can upgrade the Microsoft Dataverse for Teams solution to the full **[Microsoft Dataverse](https://docs.microsoft.com/en-us/powerapps/maker/data-platform/data-platform-intro)**.  The benefits of the Microsoft Dataverse includes environment (data) size limit of 4TB.
 
 ## Microsoft 365 Compatibility
 Solution|Commercial|GCC|GCC High|GCC DoD
