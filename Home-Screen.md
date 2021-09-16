@@ -1,11 +1,13 @@
-## Vaccine Attestation Home
+## Overview
 Primary navigation screen that enables the user to access the application's functionality.
 
-![Screenshot of Home with UI elements called out](./../../assets/home-screen.png)
+## User Interface Elements
+
+![Screenshot of Home with UI elements called out](./assets/home-screen.png)
 
 #|Description
 -|-
-1|Navigatesback to the [vaccine attestion home](./home) screen.
+1|Navigates back to the [vaccine attestion home](./home) screen.
 2|Navigates to the [attestation](./attestation) screen where the users can [submit a new attestation](./../submitting-an-attestation).
 3|Navigates the application to the [my submissions](./my-submissions) screen where the users can [view their previously submitted attestations](./../view-attestations)
 4|Useful links that the application can will in the web browser.  These are configurable in the [useful link admin settings](./../configure-useful-links).

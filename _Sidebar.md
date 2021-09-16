@@ -1,11 +1,15 @@
 * [Overview](./Home)  
-* [User Guide](./user-guide)
-  * [Submit an Attestation for Yourself](./submit-attestation-for-yourself) 
-  * [Submit an Attestation OnBehalf of a Person](./submit-attestation-onbehalf-of-another-user) 
-  *  [View Your Attestation Submissions](./view-submissions)
-  * [Exporting Vaccine Attestations](./Exporting-Vaccine-Attestation-Data)
 * [Deployment Guide](./deployment-guide)
-* [Screen References](./screen-reference)
+* How To
+  * [Submit an Attestation for Yourself](./how-to-submit-attestation-for-yourself) 
+  * [Submit an Attestation OnBehalf of a Person](./how-to-submit-attestation-onbehalf-of-another-user) 
+  * [View a Previous Submissions](./how-to-view-a-previous-submission)
+  * [Export Vaccine Attestations](./how-to-explort-Vaccine-Attestation-Data)
+* Screens
+  * [Vaccine Attestation Home](./Home-Screen)
+  * [Attestation](./Attestation-Screen)
+  * [Attestation Summary](./Attestation-Summary-Screen)
+  * [My Submissions](./My-Submissions-Screen)
   
 
 
