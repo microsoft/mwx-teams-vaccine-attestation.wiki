@@ -17,7 +17,7 @@ The **[Microsoft Dataverse for Teams](https://docs.microsoft.com/en-us/power-pla
 ### Microsoft Dataverse ###
 The Microsoft Dataverse for Teams solution can be upgraded to the **[Microsoft Dataverse](https://docs.microsoft.com/en-us/powerapps/maker/data-platform/data-platform-intro)** if your organization has Power Platform user or app licensing.  The benefits of the Microsft Dataverse includes environment (data) size limit of 4TB.
 
-## Microsoft Compatability
+## Microsoft 365 Compatability
 Solution|Commercial|GCC|GCC High|GCC DoD
 -|-|-|-|-
 Microsoft Teams Dataverse|![Supported](./assets/supported.png)|![Supported](./assets/supported.png)|![Not Supported](./assets/not-supported.png)|![Not Supported](./assets/not-supported.png)
@@ -31,8 +31,6 @@ Users are able to:
 Admins are able to:
 *  [Export vaccine attestation data for reporting](https://github.com/microsoft/mwx-teams-vaccine-attestation/wikiteams-dataverse/exporting-attestation-data)
 
-## Disclaimer
-THIS CODE IS PROVIDED AS IS WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.
 
 ## Getting Help
 If you find you're having difficulty installing the solution, have found what you believe is a bug, or just have general questions please submit an issue in the repository. We try to monitor and respond to issues as fast as you can.
