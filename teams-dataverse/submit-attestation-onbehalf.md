@@ -1,9 +1,9 @@
-## Submitting an Attestation
+## Submitting an Attestation on Behalf of Another Person
 The following steps is for users who want to submit an attestation on behalf of another person.
 
-The application enables users to submit the attestation for themself.  Click [here](./submitattesation) for those steps.
+The application enables users to submit the attestation for themself.  Click [here](https://github.com/microsoft/mwx-teams-vaccine-attestation/wiki/teams-dataverse/submit-attesation) for those steps.
 
-1.  From the [home](./screens/home) screen, click on the "submit my attestation".
+1.  From the [home](https://github.com/microsoft/mwx-teams-vaccine-attestation/wiki/teams-dataverse/screens/home) screen, click on the "submit my attestation".
 
 ![Screenshot of Home with UI elements called out](./../assets/how-to-submit-attestation-1.png)
 
@@ -21,4 +21,4 @@ For the the person you are submitting the attestation for:
 8.  Click the **Submit** button.
 
 
-9.  *(Optional)* Take a screenshot of your [attestation summary](./screens/attestation-summary) for your person records and share with the user you attested on behalf of.
+9.  *(Optional)* Take a screenshot of your [attestation summary](https://github.com/microsoft/mwx-teams-vaccine-attestation/wiki/teams-dataverse/screens/attestation-summary) for your person records and share with the user you attested on behalf of.
