@@ -1,3 +1,0 @@
-Footer
-
-This is new
