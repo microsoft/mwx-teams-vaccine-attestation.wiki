@@ -1,7 +1,7 @@
 ## Submitting an Attestation
 The following steps is for users who want to submit an attestation for themself.
 
-The application enables users to submit the attestation on behalf of another person.  Click [here](./submitting-an-attesation-onbehalf) for those steps.
+The application enables users to submit the attestation on behalf of another person.  Click [here](./submit-attesation-onbehalf) for those steps.
 
 1.  From the [home](./screens/home) screen, click on the "submit my attestation".
 
