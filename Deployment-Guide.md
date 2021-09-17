@@ -55,19 +55,22 @@ When the Import is complete, go to Solutions and select the Common Data Services
 4. Click Publish All Customizations. Now you have tables and a blank canvas application, so you can add the data to the application tables. 
 
 
-### Importing Vaccine Attestation Solution Settings
+### Configuration of app settings 
 
-The solution settings for the vaccine attestation app are stored in the solution settings table. The labels can be customized with text used within your organization. [Sample data]() for the app can found on the GitHub site. 
+The vaccine attestation app has several admin screens to manage app setting. In order to enable the admin section you must specify the object id of a Office 365 Group in the settings table. Members of this group will have admin permissions of the app and ability to update app tables. This is a manual process and must be done through the PowerApps app in Teams. 
+
+### Updating app admin group 
 
 1. Open Teams and select the PowerApps app
 2. Click on the build tab > see all link
 3. Select Tables > solution settings from left nav
 4. Click on the edit data button
+5. Add the following entries in the first row 
 
-![Edit data](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/ImportSettingsData.png)
+Column Name | Value
+----------- | -----
+Settings | GUID of O365 Group 
 
-5. Copy the data from the sample [Excel spreadsheet]() and paste into the row. The name column must contain the value of settings. 
+![Admin Group Settings](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/AdminGroup.png "Admin Group")
 
-![Add data](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/AddData.png)
-
-6. Once data is saved verify the data is loaded into the Vaccine Attestation application. 
+6. Exit Screen and return to application
