@@ -46,6 +46,8 @@ Follow the instructions to Add members to the team. Now you’re ready to create
 
 ![Import solution artifacts](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/ImportSolutionArtifacts.png)
 
+* If there are other tables list be sure to uncheck and only import the 6 required for Vaccine Attestation app. 
+
 Note the importing solution progress information.
 
 ![Import solution progress](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/ImportingSolutionProgress.png)
@@ -55,7 +57,7 @@ When the Import is complete, go to Solutions and select the Common Data Services
 4. Click Publish All Customizations. Now you have tables and a blank canvas application, so you can add the data to the application tables. 
 
 
-### Configuration of app settings 
+## Configuration of app settings 
 
 The vaccine attestation app has several admin screens to manage app setting. In order to enable the admin section you must specify the object id of a Office 365 Group in the settings table. Members of this group will have admin permissions of the app and ability to update app tables. This is a manual process and must be done through the PowerApps app in Teams. 
 
@@ -74,3 +76,32 @@ Settings | GUID of O365 Group
 ![Admin Group Settings](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/AdminGroup.png "Admin Group")
 
 6. Exit Screen and return to application
+7. Admin button now enabled for users within the O365 Group assigned 
+
+![Admin enabled homescreen](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/adminenabledhome.png "Admin Homepage")
+
+![Configure solution settings](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/adminhomepage.png "Admin Homepage")
+
+### Configure solution settings
+
+The configure solution settings screen allows you to enter text for each of the labels used to gather vaccine attestation data as well as the privacy statement. 
+
+![Configure solution settings](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/adminappsettings.png "Solution Settings")
+
+### Configure work location
+
+The configure work location screen is used if users have multiple work locations available. 
+
+![Configure work locations](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/adminworklocations.png "Work locations")
+
+### Configure attestation status
+
+The configure attestation status screen allow you to configure values that are display on the attestation status selection. 
+
+![Configure work locations](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/adminstatus.png "Attestation status")
+
+### Configure useful links
+
+The configure useful links screen allows you to setup a collection of useful links users can browse to for more information.  
+
+![Configure work locations](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/adminusefullinks.png "Useful links")
