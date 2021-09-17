@@ -71,7 +71,8 @@ The vaccine attestation app has several admin screens to manage app setting. In 
 
 Column Name | Value
 ----------- | -----
-Settings | GUID of O365 Group 
+Name | Settings
+AdminGroupGuid | GUID of O365 Group 
 
 ![Admin Group Settings](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/AdminGroup.png "Admin Group")
 
