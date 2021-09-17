@@ -91,7 +91,7 @@ The configure solution settings screen allows you to enter text for each of the 
 
 ### Configure work location
 
-The configure work location screen is used if users have multiple work locations available. 
+The configure work location screen allows you to enter work locations for users. 
 
 ![Configure work locations](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/adminworklocations.png "Work locations")
 
