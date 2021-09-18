@@ -1,5 +1,26 @@
 # Vaccine Attestation Teams Dataverse App Deployment Guide
 
+# Prerequisites
+To begin, you will need: 
+* An Office 365 subscription where you can create the following kinds of resources:  
+    * Teams
+    * Power Apps
+* A team with the users who will be submitting attestations with this app. (You can add or remove team members later!)
+* A copy of the Vaccine Attestation app GitHub repo (https://github.com/microsoft/mwx-teams-vaccine-attestation)
+
+- - -
+
+# Deployment Steps
+
+## 1. Create a Team
+It is highly recommended that a dedicated Team is created for the VaxApp. To create a Team, follow the guidance below.
+1. Open [Teams](https://teams.microsoft.com)
+1. Within Teams, select Teams from the side-rail.
+
+
+
+
+
 ## Steps to deploy the new Teams Vaccine Attestation PowerApp  
 
 1. Create a Team – Create a Team in Microsoft Teams: 
