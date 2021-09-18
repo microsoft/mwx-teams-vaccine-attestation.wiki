@@ -29,9 +29,13 @@ It is highly recommended that a dedicated Team is created for the VaxApp. To cre
 
 1. Open [Teams](https://teams.microsoft.com)
 1. Within Teams, select **Teams** from the side-rail.
+
 ![Select Teams](assets/Deploy-CreateATeam-1.png)
+
 1. Select **Join or create a team**.
+
 ![Join or Create a Team](assets/Deploy-CreateATeam-2.png)
+
 1. Select **Create team**.
 ![Create Team](assets/Deploy-CreateATeam-3.png)
 1. From the **Create a team** splash screen, select **From scratch**. NOTE: You can use “From a group or team”, but for simplicity, this documentation will start from scratch.
