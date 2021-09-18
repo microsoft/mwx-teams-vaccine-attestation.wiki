@@ -44,11 +44,11 @@ It is highly recommended that a dedicated Team is created for the VaxApp. To cre
 
 ![From scratch](assets/Deploy-CreateATeam-4.png)
 
-1. From the **What kind of team will this be?** screen, select **Private**. NOTE: Private provides the owner of the Team will control over who will be able to access the VaxApp. This Team can be “Public” or “Org-wide” however, this should be determine by your governance.
+6. From the **What kind of team will this be?** screen, select **Private**. NOTE: Private provides the owner of the Team will control over who will be able to access the VaxApp. This Team can be “Public” or “Org-wide” however, this should be determine by your governance.
 
 ![Provide Name and Description](assets/Deploy-CreateATeam-5.png)
 
-1. Provide a **Team Name** and **Description**. Select **Create**.
+7. Provide a **Team Name** and **Description**. Select **Create**.
 Example:
 **Team Name**: Vaccine Attestation
 **Description**: A location for employees to submit their Vaccine Attestation.
@@ -57,16 +57,16 @@ Example:
 
 ![Creating the Team](assets/Deploy-CreateATeam-7.png)
 
-1. Add members to Vaccine Attestation. Select **Add**.
+8. Add members to Vaccine Attestation. Select **Add**.
 NOTE: Add names, distribution list(s), or security group(s). You can always add/remove members later
 
 ![Add Members](assets/Deploy-CreateATeam-8.png)
 
-1. Select **Close**.
+9. Select **Close**.
 
 ![Close](assets/Deploy-CreateATeam-9.png)
 
-1. Congratulations! Your Team is ready!
+10. Congratulations! Your Team is ready!
 
 ![Team is Ready](assets/Deploy-CreateATeam-10.png)
 
@@ -76,51 +76,51 @@ NOTE: Add names, distribution list(s), or security group(s). You can always add/
 
 ![Select apps](assets/Deploy-AddPowerAppsToATeam-1.png)
 
-1. Within the search box, type: **Power Apps**.
+2. Within the search box, type: **Power Apps**.
 
-1. Select **Power Apps**.
+3. Select **Power Apps**.
 
 ![Select Power Apps](assets/Deploy-AddPowerAppsToATeam-2.png)
 
-1. Select the arrow next to **Add**, and select **Add to a team**.
+4. Select the arrow next to **Add**, and select **Add to a team**.
 
 ![Add Power Apps to a Team](assets/Deploy-AddPowerAppsToATeam-3.png)
 
-1. Verify that the team you created in Step 1 is selected. By default, Power Apps will be added to the default channel. You can change the channel but the following instructions will use the **General** channel. Select **Set up a tab**.
+5. Verify that the team you created in Step 1 is selected. By default, Power Apps will be added to the default channel. You can change the channel but the following instructions will use the **General** channel. Select **Set up a tab**.
 
 ![Add to Channel](assets/Deploy-AddPowerAppsToATeam-4.png)
 
-1. From the Power Apps splash screen, select **create an app in Power Apps**.
+6. From the Power Apps splash screen, select **create an app in Power Apps**.
 
 ![Create an app in Power Apps](assets/Deploy-AddPowerAppsToATeam-5.png)
 
-1. Enter a name for the Power App and select **Save**.
+7. Enter a name for the Power App and select **Save**.
 NOTE: if this is your first time using Power Apps in Teams, you will see a splash screen notifying you that Teams is “getting things ready”.
 Example: **Vaccine Attestation**.
 
 ![Provide an App Name](assets/Deploy-AddPowerAppsToATeam-6.png)
 
-1. Select **Save**.
+8. Select **Save**.
 
 ![Save](assets/Deploy-AddPowerAppsToATeam-7.png)
 
-1. Select **Publish to Teams**.
+9. Select **Publish to Teams**.
 
 ![Publish](assets/Deploy-AddPowerAppsToATeam-8.png)
 
-1. Select **Next**.
+10. Select **Next**.
 
 ![Next](assets/Deploy-AddPowerAppsToATeam-9.png)
 
-1. Select the **+** next to the Channel for deployment and select **Save and close**.
+11. Select the **+** next to the Channel for deployment and select **Save and close**.
 
 ![Save and Close](assets/Deploy-AddPowerAppsToATeam-10.png)
 
-1. Select **Teams** in the side-rail.
+12. Select **Teams** in the side-rail.
 
 ![Select Teams](assets/Deploy-CreateATeam-1.png)
 
-1. Congratulations! Within your channel, you have a Power App tab.
+13. Congratulations! Within your channel, you have a Power App tab.
 
 ![Power App for Team Ready](assets/Deploy-AddPowerAppsToATeam-11.png)
 
@@ -128,40 +128,40 @@ Example: **Vaccine Attestation**.
 
 1. Download the solution from the Vaccine Attestation repository here: [Microsoft Teams Vaccine Attestation](./)
 
-1. From the side-rail, select **Power Apps**.
+2. From the side-rail, select **Power Apps**.
 NOTE: if you do not see Power Apps in the side-rail, click on Apps and search for Power Apps. Click **Add** (or **Open** if previously added).
 
 ![Select Power Apps](assets/Deploy-ImportSolutionTeamsDataverse-1.png)
 
-1. From the **Home** tab, select the Vaccine Attestation app created earlier.
+3. From the **Home** tab, select the Vaccine Attestation app created earlier.
 
 ![Select App](assets/Deploy-ImportSolutionTeamsDataverse-2.png)
 
-1. From the **Build** tab, select the ellipses next to the app name and select **Open in Power Apps**.
+4. From the **Build** tab, select the ellipses next to the app name and select **Open in Power Apps**.
 
 ![Open in Power Apps](assets/Deploy-ImportSolutionTeamsDataverse-3.png)
 
-1. On the Power Apps->**Solutions** screen, select **Import**.
+5. On the Power Apps->**Solutions** screen, select **Import**.
 
 ![Import](assets/Deploy-ImportSolutionTeamsDataverse-4.png)
 
-1. From the Select a file pane, select **browse** and navigate to the location where you downloaded the solution in Step 1.
+6. From the Select a file pane, select **browse** and navigate to the location where you downloaded the solution in Step 1.
 
 ![Browse](assets/Deploy-ImportSolutionTeamsDataverse-5.png)
 
-1. Select **Next**.
+7. Select **Next**.
 
 ![Next](assets/Deploy-ImportSolutionTeamsDataverse-6.png)
 
-1. On the **Import** pane, verify all items are selected and select **Import**.
+8. On the **Import** pane, verify all items are selected and select **Import**.
 
 ![Importing 1](assets/Deploy-ImportSolutionTeamsDataverse-7.png)
 
 ![Importing 2](assets/Deploy-ImportSolutionTeamsDataverse-8.png)
 
-1. When the Import is complete, go to Solutions and select the Common Data Services default Solution, where the imported tables will display.
+9. When the Import is complete, go to Solutions and select the Common Data Services default Solution, where the imported tables will display.
 
-1. Click **Publish All Customizations**. All custom Dataverse tables and a blank canvas application are available. Now, you can add the data to the application tables.
+10. Click **Publish All Customizations**. All custom Dataverse tables and a blank canvas application are available. Now, you can add the data to the application tables.
 
 ## 4. Configuration of app settings
 
