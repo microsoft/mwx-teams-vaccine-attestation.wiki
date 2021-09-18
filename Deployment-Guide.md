@@ -73,53 +73,94 @@ NOTE: Add names, distribution list(s), or security group(s). You can always add/
 ## 2. Add Power Apps to the Team
 
 1. Within Teams, select **Apps** from the side-rail.
+
 ![Select apps](assets/Deploy-AddPowerAppsToATeam-1.png)
+
 1. Within the search box, type: **Power Apps**.
+
 1. Select **Power Apps**.
+
 ![Select Power Apps](assets/Deploy-AddPowerAppsToATeam-2.png)
+
 1. Select the arrow next to **Add**, and select **Add to a team**.
+
 ![Add Power Apps to a Team](assets/Deploy-AddPowerAppsToATeam-3.png)
+
 1. Verify that the team you created in Step 1 is selected. By default, Power Apps will be added to the default channel. You can change the channel but the following instructions will use the **General** channel. Select **Set up a tab**.
+
 ![Add to Channel](assets/Deploy-AddPowerAppsToATeam-4.png)
+
 1. From the Power Apps splash screen, select **create an app in Power Apps**.
+
 ![Create an app in Power Apps](assets/Deploy-AddPowerAppsToATeam-5.png)
+
 1. Enter a name for the Power App and select **Save**.
 NOTE: if this is your first time using Power Apps in Teams, you will see a splash screen notifying you that Teams is “getting things ready”.
 Example: **Vaccine Attestation**.
+
 ![Provide an App Name](assets/Deploy-AddPowerAppsToATeam-6.png)
+
 1. Select **Save**.
+
 ![Save](assets/Deploy-AddPowerAppsToATeam-7.png)
+
 1. Select **Publish to Teams**.
+
 ![Publish](assets/Deploy-AddPowerAppsToATeam-8.png)
+
 1. Select **Next**.
+
 ![Next](assets/Deploy-AddPowerAppsToATeam-9.png)
+
 1. Select the **+** next to the Channel for deployment and select **Save and close**.
+
 ![Save and Close](assets/Deploy-AddPowerAppsToATeam-10.png)
+
 1. Select **Teams** in the side-rail.
+
 ![Select Teams](assets/Deploy-CreateATeam-1.png)
+
 1. Congratulations! Within your channel, you have a Power App tab.
+
 ![Power App for Team Ready](assets/Deploy-AddPowerAppsToATeam-11.png)
 
 ## 3. Import the Solution to Teams Dataverse
 
 1. Download the solution from the Vaccine Attestation repository here: [Microsoft Teams Vaccine Attestation](./)
+
 1. From the side-rail, select **Power Apps**.
 NOTE: if you do not see Power Apps in the side-rail, click on Apps and search for Power Apps. Click **Add** (or **Open** if previously added).
+
 ![Select Power Apps](assets/Deploy-ImportSolutionTeamsDataverse-1.png)
+
 1. From the **Home** tab, select the Vaccine Attestation app created earlier.
+
 ![Select App](assets/Deploy-ImportSolutionTeamsDataverse-2.png)
+
 1. From the **Build** tab, select the ellipses next to the app name and select **Open in Power Apps**.
+
 ![Open in Power Apps](assets/Deploy-ImportSolutionTeamsDataverse-3.png)
+
 1. On the Power Apps->**Solutions** screen, select **Import**.
+
 ![Import](assets/Deploy-ImportSolutionTeamsDataverse-4.png)
+
 1. From the Select a file pane, select **browse** and navigate to the location where you downloaded the solution in Step 1.
+
 ![Browse](assets/Deploy-ImportSolutionTeamsDataverse-5.png)
+
 1. Select **Next**.
+
 ![Next](assets/Deploy-ImportSolutionTeamsDataverse-6.png)
+
 1. On the **Import** pane, verify all items are selected and select **Import**.
+
 ![Importing 1](assets/Deploy-ImportSolutionTeamsDataverse-7.png)
+
 ![Importing 2](assets/Deploy-ImportSolutionTeamsDataverse-8.png)
+
 1. When the Import is complete, go to Solutions and select the Common Data Services default Solution, where the imported tables will display.
+
 1. Click **Publish All Customizations**. All custom Dataverse tables and a blank canvas application are available. Now, you can add the data to the application tables.
 
 ## 4. Configuration of app settings
