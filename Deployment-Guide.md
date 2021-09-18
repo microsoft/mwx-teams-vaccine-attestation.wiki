@@ -37,23 +37,37 @@ It is highly recommended that a dedicated Team is created for the VaxApp. To cre
 ![Join or Create a Team](assets/Deploy-CreateATeam-2.png)
 
 1. Select **Create team**.
+
 ![Create Team](assets/Deploy-CreateATeam-3.png)
+
 1. From the **Create a team** splash screen, select **From scratch**. NOTE: You can use “From a group or team”, but for simplicity, this documentation will start from scratch.
+
 ![From scratch](assets/Deploy-CreateATeam-4.png)
+
 1. From the **What kind of team will this be?** screen, select **Private**. NOTE: Private provides the owner of the Team will control over who will be able to access the VaxApp. This Team can be “Public” or “Org-wide” however, this should be determine by your governance.
+
 ![Provide Name and Description](assets/Deploy-CreateATeam-5.png)
+
 1. Provide a **Team Name** and **Description**. Select **Create**.
 Example:
 **Team Name**: Vaccine Attestation
 **Description**: A location for employees to submit their Vaccine Attestation.
+
 ![Provide Name and Description 2](assets/Deploy-CreateATeam-6.png)
+
 ![Creating the Team](assets/Deploy-CreateATeam-7.png)
+
 1. Add members to Vaccine Attestation. Select **Add**.
 NOTE: Add names, distribution list(s), or security group(s). You can always add/remove members later
+
 ![Add Members](assets/Deploy-CreateATeam-8.png)
+
 1. Select **Close**.
+
 ![Close](assets/Deploy-CreateATeam-9.png)
+
 1. Congratulations! Your Team is ready!
+
 ![Team is Ready](assets/Deploy-CreateATeam-10.png)
 
 ## 2. Add Power Apps to the Team
