@@ -1,104 +1,130 @@
-# Vaccine Attestation Teams Dataverse App Deployment Guide
+- Deployment Guide
+    - [Prerequisites](#prerequisites)
+    - [Deployment Steps](#Deployment-Steps)
+        - [Create a Team](#1-create-a-team)
+        - [Add Power Apps to the Team](#2-add-power-apps-to-the-team)
+        - [Import the Solution to Teams Dataverse](#3-import-the-solution-to-teams-dataverse)
+        - [Configuration of app settings](#4-configuration-of-app-settings)
+    - [Troubleshooting](#5-troubleshooting)
+
+- - -
 
 # Prerequisites
-To begin, you will need: 
+
+To begin, you will need:
+
 * An Office 365 subscription where you can create the following kinds of resources:  
-    * Teams
-    * Power Apps
+  * Teams
+  * Power Apps
 * A team with the users who will be submitting attestations with this app. (You can add or remove team members later!)
-* A copy of the Vaccine Attestation app GitHub repo (https://github.com/microsoft/mwx-teams-vaccine-attestation)
+* A copy of the Vaccine Attestation app GitHub repo (<https://github.com/microsoft/mwx-teams-vaccine-attestation>)
 
 - - -
 
 # Deployment Steps
 
 ## 1. Create a Team
+
 It is highly recommended that a dedicated Team is created for the VaxApp. To create a Team, follow the guidance below.
+
 1. Open [Teams](https://teams.microsoft.com)
-1. Within Teams, select Teams from the side-rail.
+1. Within Teams, select **Teams** from the side-rail.
+![Select Teams](assets/Deploy-CreateATeam-1.png)
+1. Select **Join or create a team**.
+![Join or Create a Team](assets/Deploy-CreateATeam-2.png)
+1. Select **Create team**.
+![Create Team](assets/Deploy-CreateATeam-3.png)
+1. From the **Create a team** splash screen, select **From scratch**. NOTE: You can use “From a group or team”, but for simplicity, this documentation will start from scratch.
+![From scratch](assets/Deploy-CreateATeam-4.png)
+1. From the **What kind of team will this be?** screen, select **Private**. NOTE: Private provides the owner of the Team will control over who will be able to access the VaxApp. This Team can be “Public” or “Org-wide” however, this should be determine by your governance.
+![Provide Name and Description](assets/Deploy-CreateATeam-5.png)
+1. Provide a **Team Name** and **Description**. Select **Create**.
+Example:
+**Team Name**: Vaccine Attestation
+**Description**: A location for employees to submit their Vaccine Attestation.
+![Provide Name and Description 2](assets/Deploy-CreateATeam-6.png)
+![Creating the Team](assets/Deploy-CreateATeam-7.png)
+1. Add members to Vaccine Attestation. Select **Add**.
+NOTE: Add names, distribution list(s), or security group(s). You can always add/remove members later
+![Add Members](assets/Deploy-CreateATeam-8.png)
+1. Select **Close**.
+![Close](assets/Deploy-CreateATeam-9.png)
+1. Congratulations! Your Team is ready!
+![Team is Ready](assets/Deploy-CreateATeam-10.png)
 
+## 2. Add Power Apps to the Team
 
+1. Within Teams, select **Apps** from the side-rail.
+![Select apps](assets/Deploy-AddPowerAppsToATeam-1.png)
+1. Within the search box, type: **Power Apps**.
+1. Select **Power Apps**.
+![Select Power Apps](assets/Deploy-AddPowerAppsToATeam-2.png)
+1. Select the arrow next to **Add**, and select **Add to a team**.
+![Add Power Apps to a Team](assets/Deploy-AddPowerAppsToATeam-3.png)
+1. Verify that the team you created in Step 1 is selected. By default, Power Apps will be added to the default channel. You can change the channel but the following instructions will use the **General** channel. Select **Set up a tab**.
+![Add to Channel](assets/Deploy-AddPowerAppsToATeam-4.png)
+1. From the Power Apps splash screen, select **create an app in Power Apps**.
+![Create an app in Power Apps](assets/Deploy-AddPowerAppsToATeam-5.png)
+1. Enter a name for the Power App and select **Save**.
+NOTE: if this is your first time using Power Apps in Teams, you will see a splash screen notifying you that Teams is “getting things ready”.
+Example: **Vaccine Attestation**.
+![Provide an App Name](assets/Deploy-AddPowerAppsToATeam-6.png)
+1. Select **Save**.
+![Save](assets/Deploy-AddPowerAppsToATeam-7.png)
+1. Select **Publish to Teams**.
+![Publish](assets/Deploy-AddPowerAppsToATeam-8.png)
+1. Select **Next**.
+![Next](assets/Deploy-AddPowerAppsToATeam-9.png)
+1. Select the **+** next to the Channel for deployment and select **Save and close**.
+![Save and Close](assets/Deploy-AddPowerAppsToATeam-10.png)
+1. Select **Teams** in the side-rail.
+![Select Teams](assets/Deploy-CreateATeam-1.png)
+1. Congratulations! Within your channel, you have a Power App tab.
+![Power App for Team Ready](assets/Deploy-AddPowerAppsToATeam-11.png)
 
+## 3. Import the Solution to Teams Dataverse
 
+1. Download the solution from the Vaccine Attestation repository here: [Microsoft Teams Vaccine Attestation](./)
+1. From the side-rail, select **Power Apps**.
+NOTE: if you do not see Power Apps in the side-rail, click on Apps and search for Power Apps. Click **Add** (or **Open** if previously added).
+![Select Power Apps](assets/Deploy-ImportSolutionTeamsDataverse-1.png)
+1. From the **Home** tab, select the Vaccine Attestation app created earlier.
+![Select App](assets/Deploy-ImportSolutionTeamsDataverse-2.png)
+1. From the **Build** tab, select the ellipses next to the app name and select **Open in Power Apps**.
+![Open in Power Apps](assets/Deploy-ImportSolutionTeamsDataverse-3.png)
+1. On the Power Apps->**Solutions** screen, select **Import**.
+![Import](assets/Deploy-ImportSolutionTeamsDataverse-4.png)
+1. From the Select a file pane, select **browse** and navigate to the location where you downloaded the solution in Step 1.
+![Browse](assets/Deploy-ImportSolutionTeamsDataverse-5.png)
+1. Select **Next**.
+![Next](assets/Deploy-ImportSolutionTeamsDataverse-6.png)
+1. On the **Import** pane, verify all items are selected and select **Import**.
+![Importing 1](assets/Deploy-ImportSolutionTeamsDataverse-7.png)
+![Importing 2](assets/Deploy-ImportSolutionTeamsDataverse-8.png)
+1. When the Import is complete, go to Solutions and select the Common Data Services default Solution, where the imported tables will display.
+1. Click **Publish All Customizations**. All custom Dataverse tables and a blank canvas application are available. Now, you can add the data to the application tables.
 
-## Steps to deploy the new Teams Vaccine Attestation PowerApp  
+## 4. Configuration of app settings
 
-1. Create a Team – Create a Team in Microsoft Teams: 
-2. On the bottom, left side of the Teams application, select Join or create a team. 
+The vaccine attestation app has several admin screens to manage app setting. In order to enable the admin section you must specify the object id of a Office 365 Group in the settings table. Members of this group will have admin permissions of the app and ability to update app tables. This is a manual process and must be done through the PowerApps app in Teams.
 
-![Create Team](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/CreateTeam.png)
+### Updating app admin group
 
-Follow the steps to create a basic team from scratch.  
-
-3. Determine if the team should be Private and only available to those invited, or Public and available to anyone inside the organization.  
-4. Click the Create button.
-
-![New Team](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/NewTeam.png)
-
-Follow the instructions to Add members to the team. Now you’re ready to create your first application!
-
-## [Create your first app in Teams](https://docs.microsoft.com/en-us/powerapps/teams/create-first-app)
-
-1. Select create an app in Power Apps
-
-![Create PowerApp](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/CreatePowerApp.png)
-
-2. In the top right window, Save your application.  
-
-![Save PowerApp](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/SavePowerApp.png)
-
-3. Publish updates to Teams. Add the New Attestation App to the channel by clicking on the plus (+) icon as shown below.  
-
-![Publish App Teams](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/PublishAppTeams.png)
-
-![Save to Channel](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/SavetoChannel.png)
-
-4. In the Teams tab, find the New Team and find the New Team Attestation App.
-5. Download the solution from the Vaccine Attestation repo here: [Microsoft Teams Vaccine Attestation]() 
-
-### Importing Solution to Teams Dataverse
-
-1. Navigate to the PowerApps tab in Teams and select your New Team Attestation Application.
-2. Select the elipses next to your team name, and Open in PowerApps. This will open PowerApps for only apps in your environment on the team selected, New Team.
-
-![Select Environment](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/SelectEnvironment.png)
-
-3. Browse to the location on your PC or OneDrive where you downloaded and saved the solution. Select the zip file and click Next, then Import when prompted.  
-
-![Import solution artifacts](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/ImportSolutionArtifacts.png)
-
-* If there are other tables list be sure to uncheck and only import the 6 required for Vaccine Attestation app. 
-
-Note the importing solution progress information.
-
-![Import solution progress](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/ImportingSolutionProgress.png)
-
-When the Import is complete, go to Solutions and select the Common Data Services default Solution, where the imported tables will display.
-
-4. Click Publish All Customizations. Now you have tables and a blank canvas application, so you can add the data to the application tables. 
-
-
-## Configuration of app settings 
-
-The vaccine attestation app has several admin screens to manage app setting. In order to enable the admin section you must specify the object id of a Office 365 Group in the settings table. Members of this group will have admin permissions of the app and ability to update app tables. This is a manual process and must be done through the PowerApps app in Teams. 
-
-### Updating app admin group 
-
-1. Open Teams and select the PowerApps app
-2. Click on the build tab > see all link
-3. Select Tables > solution settings from left nav
-4. Click on the edit data button
-5. Add the following entries in the first row 
+1. Open **Teams** and select the Power Apps app
+2. Select the **Build** tab > see all link
+3. Select **Tables** > solution settings from the left navigation
+4. Select the **edit data** button
+5. Add the following entries in the first row
 
 Column Name | Value
 ----------- | -----
 Name | Settings
-AdminGroupGuid | GUID of O365 Group 
+AdminGroupGuid | GUID of O365 Group
 
 ![Admin Group Settings](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/AdminGroup.png "Admin Group")
 
 6. Exit Screen and return to application
-7. Admin button now enabled for users within the O365 Group assigned 
+7. Admin button now enabled for users within the O365 Group assigned
 
 ![Admin enabled homescreen](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/adminenabledhome.png "Admin Homepage")
 
@@ -106,19 +132,19 @@ AdminGroupGuid | GUID of O365 Group
 
 ### Configure solution settings
 
-The configure solution settings screen allows you to enter text for each of the labels used to gather vaccine attestation data as well as the privacy statement. 
+The configure solution settings screen allows you to enter text for each of the labels used to gather vaccine attestation data as well as the privacy statement.
 
 ![Configure solution settings](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/adminappsettings.png "Solution Settings")
 
 ### Configure work location
 
-The configure work location screen allows you to enter work locations for users. 
+The configure work location screen allows you to enter work locations for users.
 
 ![Configure work locations](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/adminworklocations.png "Work locations")
 
 ### Configure attestation status
 
-The configure attestation status screen allow you to configure values that are display on the attestation status selection. 
+The configure attestation status screen allow you to configure values that are display on the attestation status selection.
 
 ![Configure work locations](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/adminstatus.png "Attestation status")
 
@@ -127,3 +153,5 @@ The configure attestation status screen allow you to configure values that are d
 The configure useful links screen allows you to setup a collection of useful links users can browse to for more information.  
 
 ![Configure work locations](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/adminusefullinks.png "Useful links")
+
+## 5. Troubleshooting
