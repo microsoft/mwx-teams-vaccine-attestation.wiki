@@ -155,7 +155,7 @@ NOTE: if you do not see Power Apps in the side-rail, click on Apps and search fo
 
 8. On the **Import** pane, verify all items are selected and select **Import**.
 
-![Importing 2](assets/solutionimport.png)
+![Importing 2](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/SolutionImport.png)
 
 _* If there are other tables list be sure to uncheck and only import the 5 required for Vaccine Attestation app._
 
