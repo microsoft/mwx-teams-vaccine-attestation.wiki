@@ -159,7 +159,7 @@ NOTE: if you do not see Power Apps in the side-rail, click on Apps and search fo
 
 ![Importing 2](assets/Deploy-ImportSolutionTeamsDataverse-8.png)
 
-_*If there are other tables list be sure to uncheck and only import the 6 required for Vaccine Attestation app._
+_* If there are other tables list be sure to uncheck and only import the 6 required for Vaccine Attestation app._
 
 9. When the Import is complete, go to Solutions and select the Common Data Services default Solution, where the imported tables will display.
 
