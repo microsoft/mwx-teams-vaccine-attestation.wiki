@@ -25,12 +25,12 @@ Microsoft Dataverse|![Supported](./assets/supported.png)|![Supported](./assets/s
 
 ## Solution Functionality
 Users are able to: 
-*  [Submit an attestation for themselves](https://github.com/microsoft/mwx-teams-vaccine-attestation/wikiteams-dataverse/submit-attestation)
-*  [Submit an attestation on behalf of another person](https://github.com/microsoft/mwx-teams-vaccine-attestation/wikiteams-dataverse/submit-attestation-on-behalf)
-*  [View their attestation submissions](https://github.com/microsoft/mwx-teams-vaccine-attestation/wikiteams-dataverse/view-submissions)
+*  [Submit an attestation for themselves](https://github.com/microsoft/mwx-teams-vaccine-attestation/wiki/how-to-submit-attestation-for-yourself)
+*  [Submit an attestation on behalf of another person](https://github.com/microsoft/mwx-teams-vaccine-attestation/wiki/how-to-submit-attestation-on-behalf-of-another-person)
+*  [View their attestation submissions](https://github.com/microsoft/mwx-teams-vaccine-attestation/wiki/My-Submissions-Screen)
 
 Admins are able to:
-*  [Export vaccine attestation data for reporting](https://github.com/microsoft/mwx-teams-vaccine-attestation/wikiteams-dataverse/exporting-attestation-data)
+*  [Export vaccine attestation data for reporting](https://github.com/microsoft/mwx-teams-vaccine-attestation/wiki/how-to-export-Vaccine-Attestation-Data)
 
 
 ## Getting Help
