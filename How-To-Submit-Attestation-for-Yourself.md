@@ -18,8 +18,8 @@ The application enables users to submit the attestation on behalf of another per
 
 
 5.  Specify your **Attestation Status**.
-6.  Based on what you selected for **Attestation Status**, you will need to specify either your **Date of Most Recent Vaccine** OR your **Date of Most Recent Negative COVID-19 Test**
-    * If your status is **I am fully vaccinated**, specify your **Date of Most Recent Vaccine**.
+6.  Based on what you selected for **Attestation Status**, you will need to specify: 
+    * If your status is **I am fully vaccinated**, specify your **Date of Most Recent Vaccine** and upload vaccine card images clicking on the **Upload Images** button and selecting the image file the corresponding image file(s) on your device.
     ![Screenshot of Attestation Status Information with "I am fully vaccinated" selected with UI elements called out](./assets/how-to-submit-attestation-4.png)
 
     * If your status is NOT **I am fully vaccinated**, specify your **Date of Most Recent Negative COVID-19 Test**.
