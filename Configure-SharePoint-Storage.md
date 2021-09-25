@@ -1,0 +1,57 @@
+# Setup and configure SharePoint Storage 
+
+The VaxApp has the ability to offload images stored in Teams Dataverse table to SharePoint online. The setting to toggle the ability to use SharePoint Online vs Teams Dataverse storage is within the admin screen Configure Solution Settings. To enable the feature set value to Yes. 
+
+![Enable SharePoint Storage](assets/sharepointstorage.png)
+
+## Create SharePoint lists for storage
+
+The solution contains 2 Flow. The CreateDropOffLibraryandFinalEmail is used to create lists within a SharePoint site to host the images. The second Flow VaccineDropOffFlow is used to move Flows and apply metadata. 
+
+### Create SharePoint Lists with Flow
+
+1. Create SharePoint Connection 
+
+2. Select CreateDropOffLibraryandFinalEmail flow from the cloud Flows within Teams Dataverse 
+
+![Select CreateDropOffLibraryandFinalEmail Flow](assets/cloudflows.png)
+
+3. Click on the run button
+
+![Run CreateDropOffLibraryandFinalEmail Flow](assets/rundoclibraryflow.png)
+
+4. Enter in SharePoint URL for hosting the images for VaxApp
+
+![Run CreateDropOffLibraryandFinalEmail Flow](assets/flowdoclibraryinput.png)
+
+5. Click on run button
+
+### Configure VaccineDropOffFlow
+
+1. Create SharePoint Connection
+
+2. Select VaccineDropOffFlow from the cloud Flows within Teams Dataverse
+
+![Select VaccineDropOffFlow](assets/cloudflows.png)
+
+3. Click on edit button
+
+![Edit VaccineDropOffFlow](assets/editvaccindropoff.png)
+
+4. Edit SharePoint Url and list on each of the SharePoint actions within the Flow
+5. Use Drop Off Images List for list value in the following actions:
+    
+    * Get Items
+    * Get Attachments
+    * Get attachments content
+    * Delete item
+6. Use VaccineImagesLibrary for Folder Path in Create File actions
+
+![Folder Path](assets/folderpath.png)
+
+7. Use Vaccine Images Library for library name in Update File properties actions
+8. Save Flow
+
+
+## Update PowerApp SharePoint Connection
+
