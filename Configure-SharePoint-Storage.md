@@ -55,3 +55,27 @@ The solution contains 2 Flow. The CreateDropOffLibraryandFinalEmail is used to c
 
 ## Update PowerApp SharePoint Connection
 
+1. Select VaxApp from with apps in Teams Dataverse
+
+![Select App](assets/vaxapp.png)
+
+2. Remove the SharePoint connection from the connections list within app
+
+![Remove Connection](assets/vaxappsharepointconnection.png)
+
+3. Click on add data and select SharePoint connector
+
+![Add Connection](assets/addspoconnector.png)
+
+4. Select SharePoint Url where you configured lists for hosting 
+
+![Select  SharePoint site](assets/selectsiteconnector.png)
+
+5. Select the Drop Off List library for the list of lists
+
+![Select  SharePoint list](assets/spodropofflist.png)
+
+6. Confirm there are no errors under the app checker, save and publish to Teams. 
+
+![Confirm errors and publish](assets/appchecker.png)
+
