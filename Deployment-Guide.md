@@ -127,7 +127,7 @@ Example: **Vaccine Attestation**.
 
 ## 3. Import the Solution to Teams Dataverse
 
-1. Download the solution from the Vaccine Attestation repository here: [Microsoft Teams Vaccine Attestation](https://github.com/microsoft/mwx-teams-vaccine-attestation/blob/main/Solutions/Vaccine%20App_TeamsDataverse.zip)
+1. Download the solution from the Vaccine Attestation repository here: [Microsoft Teams Vaccine Attestation](https://github.com/microsoft/mwx-teams-vaccine-attestation/blob/main/Solutions/Vaccine%20App%20-%20v1.10.zip)
 
 2. From the side-rail, select **Power Apps**.
 NOTE: if you do not see Power Apps in the side-rail, click on Apps and search for Power Apps. Click **Add** (or **Open** if previously added).
