@@ -138,23 +138,19 @@ NOTE: if you do not see Power Apps in the side-rail, click on Apps and search fo
 
 ![Select App](assets/Deploy-ImportSolutionTeamsDataverse-2.png)
 
-4. From the **Build** tab, select the ellipses next to the app name and select **Open in Power Apps**.
+4. From the **Build** tab, select the ellipses next to the app name and select **Import**.
 
-![Open in Power Apps](assets/Deploy-ImportSolutionTeamsDataverse-3.png)
+![Open in Power Apps](assets/importvaxapp.png)
 
-5. On the Power Apps->**Solutions** screen, select **Import**.
-
-![Import](assets/Deploy-ImportSolutionTeamsDataverse-4.png)
-
-6. From the Select a file pane, select **browse** and navigate to the location where you downloaded the solution in Step 1.
+5. From the Select a file pane, select **browse** and navigate to the location where you downloaded the solution in Step 1.
 
 ![Browse](assets/Deploy-ImportSolutionTeamsDataverse-5.png)
 
-7. Select **Next**.
+6. Select **Next**.
 
 ![Next](assets/Deploy-ImportSolutionTeamsDataverse-6.png)
 
-8. On the **Import** pane, verify all items are selected and select **Import**.
+7. On the **Import** pane, verify all items are selected and select **Import**.
 
 ![Importing 2](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/SolutionImport.png)
 
@@ -167,9 +163,9 @@ _* If there are other tables list be sure to uncheck and only import the 5 requi
   * Useful links
   
 
-9. When the Import is complete, go to Solutions and select the Common Data Services default Solution, where the imported tables will display.
+8. When the Import is complete, go to Solutions and select the Common Data Services default Solution, where the imported tables will display.
 
-10. Click **Publish All Customizations**. All custom Dataverse tables and a blank canvas application are available. Now, you can add the data to the application tables.
+11. Click **Publish All Customizations**. All custom Dataverse tables and a blank canvas application are available. Now, you can add the data to the application tables.
 
 ## 4. Configuration of app settings
 
