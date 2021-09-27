@@ -1,10 +1,35 @@
+- Configure SharePoint Storage Guide
+    - [Overview](#Setup-and-configure-SharePoint-Storage)
+        - [Import Flow](#1-Import-Flows)
+        - [Create SP List and configure Flows](#2-Create-SharePoint-lists-for-storage-and-configure-flows)
+        - [Update PowerApps SharePoint Connector](#3-Update-PowerApp-SharePoint-Connection)
 # Setup and configure SharePoint Storage 
 
 The VaxApp has the ability to offload images stored in Teams Dataverse table to SharePoint online. The setting to toggle the ability to use SharePoint Online vs Teams Dataverse storage is within the admin screen Configure Solution Settings. To enable the feature set value to Yes. 
 
 ![Enable SharePoint Storage](assets/sharepointstorage.png)
 
-## Create SharePoint lists for storage
+## 1. Import Flows
+
+Download the 2 Flows located in the GitHub repo under solutions [Flows](https://github.com/microsoft/mwx-teams-vaccine-attestation/tree/main/Solutions)
+
+1. Open Teams Dataverse to team where VaxApp was deployed and click on Build > See All
+
+![Importing Flows](assets/importflows.png)
+
+2. Select Cloud Flows
+
+![Select Flows](assets/importflowspart2.png)
+
+3. Click on import and browse to zip file
+
+If you don't have existing SharePoint connection click on new connections create connection to SharePoint. Once connection is created return to screen and select refresh and select newly created connection. 
+
+![Importing Flows](assets/importflowspart3.png)
+
+4. Import the solution
+
+## 2. Create SharePoint lists for storage and configure Flows
 
 The solution contains 2 Flow. The CreateDropOffLibraryandFinalEmail is used to create lists within a SharePoint site to host the images. The second Flow VaccineDropOffFlow is used to move Flows and apply metadata. 
 
@@ -53,7 +78,7 @@ The solution contains 2 Flow. The CreateDropOffLibraryandFinalEmail is used to c
 8. Save Flow
 
 
-## Update PowerApp SharePoint Connection
+## 3. Update PowerApp SharePoint Connection
 
 1. Select VaxApp from with apps in Teams Dataverse
 
@@ -77,5 +102,5 @@ The solution contains 2 Flow. The CreateDropOffLibraryandFinalEmail is used to c
 
 6. Confirm there are no errors under the app checker, save and publish to Teams. 
 
-![Confirm errors and publish](assets/appchecker.png)
+![Confirm errors and publish](assets/appcheck.png)
 
