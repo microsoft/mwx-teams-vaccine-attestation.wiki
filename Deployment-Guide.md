@@ -187,7 +187,7 @@ Column Name | Value
 Name | Settings
 AdminGroupGuid | GUID of O365 Group
 
-![Admin Group Settings](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/AdminGroup.png "Admin Group")
+![admingroup](https://user-images.githubusercontent.com/47872678/134915338-0bfd829b-4ae0-4ce2-9fbb-ccf547fff71a.png)
 
 6. Exit Screen and return to application
 7. Admin button now enabled for users within the O365 Group assigned
