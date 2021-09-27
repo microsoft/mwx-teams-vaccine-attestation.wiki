@@ -61,7 +61,7 @@ The solution contains 2 Flow. The CreateDropOffLibraryandFinalEmail is used to c
 
 3. Click on edit button
 
-![Edit VaccineDropOffFlow](assets/editvaccindropoff.png)
+![Edit VaccineDropOffFlow](assets/editvaccinedropoff.png)
 
 4. Edit SharePoint Url and list on each of the SharePoint actions within the Flow
 5. Use Drop Off Images List for list value in the following actions:
@@ -86,7 +86,7 @@ The solution contains 2 Flow. The CreateDropOffLibraryandFinalEmail is used to c
 
 2. Remove the SharePoint connection from the connections list within app
 
-![Remove Connection](assets/vaxappsharepointconnection.png)
+![Remove Connection](assets/vaxappspoconnection.png)
 
 3. Click on add data and select SharePoint connector
 
