@@ -5,7 +5,8 @@
         - [Add Power Apps to the Team](#2-add-power-apps-to-the-team)
         - [Import the Solution to Teams Dataverse](#3-import-the-solution-to-teams-dataverse)
         - [Configuration of app settings](#4-configuration-of-app-settings)
-    - [Troubleshooting](#5-troubleshooting)
+        - [Configuration of image storage](#5-configuration-of-image-storage)
+    - [Troubleshooting](#6-troubleshooting)
 
 - - -
 
@@ -220,4 +221,17 @@ The configure useful links screen allows you to setup a collection of useful lin
 
 ![Configure work locations](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/adminusefullinks.png "Useful links")
 
-## 5. Troubleshooting
+## 5. Configuration-of-image-storage
+
+The VaxApp supports storing of images in either the Teams Dataverse table or you can offload images to a SharePoint list to save storage space in the CDS database. 
+
+To configure the VaxApp to use internal table storage within Teams Dataverse you need to update the set the following value to No with solution settings screen. 
+
+![Enable CDS Storage](assets/cdsimagestorage.png)
+
+If you want to configure SharePoint as your image storage respository set the following value to Yes and follow steps in the [Configure SharePoint Storage](https://github.com/microsoft/mwx-teams-vaccine-attestation/wiki/Configure-SharePoint-Storage)
+
+![Enable SharePoint Storage](assets/sharepointstorage.png)
+
+
+## 6. Troubleshooting
