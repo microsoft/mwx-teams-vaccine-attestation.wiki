@@ -1,4 +1,5 @@
-* [Overview](./Home)  
+* [Overview](./Home)
+* [Changelog](./changelog)  
 * [Deployment Guide](./deployment-guide)
 * [How To](./how-to)
   * [Submit an Attestation for Yourself](./how-to-submit-attestation-for-yourself) 
