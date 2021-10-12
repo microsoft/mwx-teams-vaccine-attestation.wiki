@@ -134,9 +134,9 @@ NOTE: if you do not see Power Apps in the side-rail, click on Apps and search fo
 
 ![Select Power Apps](assets/Deploy-ImportSolutionTeamsDataverse-1.png)
 
-3. From the **Home** tab, select the Vaccine Attestation app created earlier.
+3. From the **Build** tab, select the Seem more link at bottom. 
 
-![Select App](assets/Deploy-ImportSolutionTeamsDataverse-2.png)
+![Select App](assets/seemoreimport.png)
 
 4. From the **Build** tab, select the ellipses next to the app name and select **Import**.
 
