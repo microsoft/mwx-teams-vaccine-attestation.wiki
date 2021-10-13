@@ -163,10 +163,19 @@ _* If there are other tables list be sure to uncheck and only import the 5 requi
   * Useful links
   
 
-8. When the Import is complete, go to Solutions and select the Common Data Services default Solution, where the imported tables will display.
+8. When the Import is complete, select apps from left menu and click on the VaxApp. This will open application. 
 
-11. Click **Publish All Customizations**. All custom Dataverse tables and a blank canvas application are available. Now, you can add the data to the application tables.
+![ImportComplete](assets/importcomplete.png)
 
+9. Click on allow when prompted for connections and then publish to Team. 
+
+![PublishTeam](assets/publishteam.png)
+
+Select desired channel to publish app. Once publish is complete you should see VaxApp and tab within channel. 
+
+![SelectChannel](assets/selectchannel.png)
+
+![PublishedChannel](assets/publishedchannel.png)
 ## 4. Configuration of app settings
 
 The vaccine attestation app has several admin screens to manage app setting. In order to enable the admin section you must specify the object id of a Office 365 Group in the settings table. Members of this group will have admin permissions of the app and ability to update app tables. This is a manual process and must be done through the PowerApps app in Teams.
