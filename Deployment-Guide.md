@@ -173,7 +173,7 @@ _* If there are other tables list be sure to uncheck and only import the 5 requi
 
 Select desired channel to publish app. Once publish is complete you should see VaxApp and tab within channel. 
 
-![SelectChannel](assets/selectchannel.png)
+![SelectChannel](assets/selectchannelimport.png)
 
 ![PublishedChannel](assets/publishedchannel.png)
 ## 4. Configuration of app settings
