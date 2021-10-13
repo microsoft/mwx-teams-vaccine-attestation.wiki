@@ -163,7 +163,7 @@ _* If there are other tables list be sure to uncheck and only import the 5 requi
   * Useful links
   
 
-8. When the Import is complete, select apps from left menu and click on the VaxApp. This will open application. 
+8. When the Import is complete, select apps from left menu and click on the VaxApp. This will open application in PowerApps editor. 
 
 ![ImportComplete](assets/importcomplete.png)
 
