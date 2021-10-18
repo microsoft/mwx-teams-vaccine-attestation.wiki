@@ -140,6 +140,7 @@ NOTE: if you do not see Power Apps in the side-rail, click on Apps and search fo
 
 4. From the **Build** tab select **Import**.
 
+![Import App](assets/importapp.png)
 
 5. From the Select a file pane, select **browse** and navigate to the location where you downloaded the solution in Step 1.
 
