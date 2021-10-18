@@ -138,9 +138,8 @@ NOTE: if you do not see Power Apps in the side-rail, click on Apps and search fo
 
 ![Select App](assets/seemoreimport.png)
 
-4. From the **Build** tab, select the ellipses next to the app name and select **Import**.
+4. From the **Build** tab select **Import**.
 
-![Open in Power Apps](assets/importvaxapp.png)
 
 5. From the Select a file pane, select **browse** and navigate to the location where you downloaded the solution in Step 1.
 
