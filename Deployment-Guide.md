@@ -154,13 +154,14 @@ NOTE: if you do not see Power Apps in the side-rail, click on Apps and search fo
 
 ![Importing 2](https://raw.githubusercontent.com/wiki/microsoft/mwx-teams-vaccine-attestation/assets/SolutionImport.png)
 
-_* If there are other tables list be sure to uncheck and only import the 5 required for Vaccine Attestation app._
+_* If there are other tables list be sure to uncheck and only import the 6 required for Vaccine Attestation app._
 
   * Attestation Status
   * Work Site
   * Attestation
   * Solution Settings
   * Useful links
+  * AttestationVacHold
   
 
 8. When the Import is complete, select apps from left menu and click on the VaxApp. This will open application in PowerApps editor. 
