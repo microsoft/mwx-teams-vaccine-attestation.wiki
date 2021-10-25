@@ -189,10 +189,9 @@ The vaccine attestation app has several admin screens to manage app setting. In 
 4. Select the **edit data** button
 5. Add the following entries in the first row
 
-Column Name | Value
+Name | AdminGroupGuid
 ----------- | -----
-Name | Settings
-AdminGroupGuid | GUID of O365 Group
+Settings | GUID of O365 Group
 
 ![admingroup](https://user-images.githubusercontent.com/47872678/134915338-0bfd829b-4ae0-4ce2-9fbb-ccf547fff71a.png)
 
